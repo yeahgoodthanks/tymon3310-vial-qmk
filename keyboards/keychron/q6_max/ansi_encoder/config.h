@@ -27,6 +27,7 @@
 /* Indications */
 #    define NUM_LOCK_INDEX 37
 #    define CAPS_LOCK_INDEX 62
+#    define AUTOSHIFT_INDICATOR_INDEX 19
 #    define LOW_BAT_IND_INDEX \
         { 98 }
 

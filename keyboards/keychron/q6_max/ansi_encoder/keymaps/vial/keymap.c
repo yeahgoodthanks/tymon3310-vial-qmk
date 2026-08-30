@@ -71,3 +71,10 @@ const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][2] = {
     [WIN_FN]   = {ENCODER_CCW_CW(UG_VALD, UG_VALU)},
 };
 #endif // ENCODER_MAP_ENABLE
+
+bool rgb_matrix_indicators_advanced_user(uint8_t led_min, uint8_t led_max) {
+    if(get_autoshift_state()) {
+        RGB_MATRIX_INDICATOR_SET_COLOR(AUTOSHIFT_INDICATOR_INDEX, 255, 255, 255)
+    }
+    return false;
+}
